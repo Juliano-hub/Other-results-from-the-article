@@ -41,15 +41,15 @@ corresponds to $T^{F}_{5.00}$).
 | `LukasiewiczAND` | $T_{L}$ | `LukasiewiczOR` | $S_{L}$ |
 | `MinAND` | $T_{\min}$ | `MaxOR` | $S_{\max}$ |
 | `DrasticAND` | $T_{D}$ | `DrasticOR` | $S_{D}$ |
-| `NilpotentMin` | $T_{nM}$ | | |
-| `HamacherAND` | $T^{H}_{\lambda}$ | `HamacherOR` | $S^{H}_{\lambda}$ |
-| `FrankAND` | $T^{F}_{\lambda}$ | `FrankOR` | $S^{F}_{\lambda}$ |
-| `SchweizerSklarAND` | $T^{SS}_{\lambda}$ | `SchweizerSklarOR` | $S^{SS}_{\lambda}$ |
-| `YagerAND` | $T^{Y}_{\lambda}$ | `YagerOR` | $S^{Y}_{\lambda}$ |
-| `DombiAND` | $T^{D}_{\lambda}$ | `DombiOR` | $S^{D}_{\lambda}$ |
-| `AczelAlsinaAND` | $T^{AA}_{\lambda}$ | `AczelAlsinaOR` | $S^{AA}_{\lambda}$ |
-| `ArithmeticMean` | $AM$ | `GeometricMean` | $GM$ |
-| `HarmonicMean` | $HM$ | `MedianAggregation` | $MED$ |
-| `PowerMean` | $M_{\lambda}$ | `Overlap` | $O$ |
-| `Grouping` | $G$ | `Example9Aggregation` | $B^{9}$ |
-|  `Example10Aggregation` | $B^{10}$ | `Example11Aggregation` | $B^{11}$ |
+| `NilpotentMin` | $T_{nM}$ | `HamacherAND` | $T^{H}_{\lambda}$ |
+| `HamacherOR` | $S^{H}_{\lambda}$ | `FrankAND` | $T^{F}_{\lambda}$ |
+| `FrankOR` | $S^{F}_{\lambda}$ | `SchweizerSklarAND` | $T^{SS}_{\lambda}$ |
+| `SchweizerSklarOR` | $S^{SS}_{\lambda}$ | `YagerAND` | $T^{Y}_{\lambda}$ |
+| `YagerOR` | $S^{Y}_{\lambda}$ | `DombiAND` | $T^{D}_{\lambda}$ |
+| `DombiOR` | $S^{D}_{\lambda}$ | `AczelAlsinaAND` | $T^{AA}_{\lambda}$ |
+| `AczelAlsinaOR` | $S^{AA}_{\lambda}$ | `ArithmeticMean` | $AM$ | 
+| `GeometricMean` | $GM$ | `HarmonicMean` | $HM$ |
+| `MedianAggregation` | $MED$ | `PowerMean` | $M_{\lambda}$ |
+| `Overlap` | $O$ | `Grouping` | $G$ |
+| `Example9Aggregation` | $B^{9}$ |  `Example10Aggregation` | $B^{10}$ |
+| `Example11Aggregation` | $B^{11}$ |
