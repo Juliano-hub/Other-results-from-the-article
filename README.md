@@ -2,7 +2,7 @@
 
 This repository contains the results, statistical comparisons, and classification metrics obtained for the proposed model ANFIS-A2C2.
 
-## 📁 ANFIS-A2C2 aggregators comparisons
+## 📁 Raw results of proposed model ANFIS-A2C2
 
 Contains the execution time and the classification metrics obtained for the proposed model across all datasets and it's respective standard deviation.
 
@@ -12,7 +12,7 @@ Contains the execution time and the classification metrics obtained for the prop
 - `Precision.csv` — Precision of the proposed model across all datasets.
 - `Recall.csv` — Recall of the proposed model across all datasets.
 
-### 📁 Raw results of proposed model ANFIS-A2C2
+### 📁 ANFIS-A2C2 aggregators comparisons
 
 Statistical comparison among the **161 aggregators configurations** evaluated internally to select the aggregator used in the final ANFIS-A2C2 architecture (see the [Aggregator Notation](#-aggregator-notation) section below for the symbol mapping).
 
